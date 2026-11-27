@@ -1,0 +1,262 @@
+[
+ {
+  "area": "Core",
+  "question": "What is the Montreal Protocol?",
+  "choices": [
+   "A U.S. law that sets technician pay rates",
+   "A shipping rule for refrigerant cylinders",
+   "An international treaty that phases out the production and use of ozone-depleting substances",
+   "An equipment-testing standard for recovery machines"
+  ],
+  "answer": "C",
+  "explanation": "The Montreal Protocol is the international agreement to phase out ozone-depleting substances. Title VI of the U.S. Clean Air Act carries out those commitments, including Section 608 for refrigerant management.",
+  "ref": "Clean Air Act Title VI (42 U.S.C. 7671 et seq.)"
+ },
+ {
+  "area": "Core",
+  "question": "Which description fits recycling refrigerant?",
+  "choices": [
+   "Reprocessing refrigerant to the purity specification in Appendix A and verifying it by laboratory analysis",
+   "Removing refrigerant and storing it unchanged",
+   "Destroying refrigerant in an approved incinerator",
+   "Cleaning recovered refrigerant for reuse, such as by oil separation and filter-driers, without meeting full reclamation requirements"
+  ],
+  "answer": "D",
+  "explanation": "Recycling cleans refrigerant for reuse in equipment of the same owner, typically with oil separation and filter-driers. It does not have to meet the full reclamation standard.",
+  "ref": "40 CFR 82.152 (definition of recycle)"
+ },
+ {
+  "area": "Core",
+  "question": "Which certification covers all appliance categories handled under Type I, Type II and Type III?",
+  "choices": [
+   "Universal",
+   "Type I",
+   "Type II",
+   "Type III"
+  ],
+  "answer": "A",
+  "explanation": "Universal certification covers the appliances in Types I, II and III.",
+  "ref": "40 CFR 82.161"
+ },
+ {
+  "area": "Core",
+  "question": "An apprentice may work on refrigerant systems without certification only if:",
+  "choices": [
+   "The apprentice has worked for 90 days",
+   "A certified technician closely and continually supervises the work",
+   "The system holds under 5 pounds",
+   "The owner signs a waiver"
+  ],
+  "answer": "B",
+  "explanation": "Apprentices are exempt from certification when a certified technician closely and continually supervises work that could release refrigerant. Both are responsible for compliance.",
+  "ref": "40 CFR 82.161"
+ },
+ {
+  "area": "Core",
+  "question": "Recovery cylinders should not be filled beyond about what percentage of their capacity, to leave room for liquid expansion?",
+  "choices": [
+   "80 percent",
+   "100 percent",
+   "95 percent",
+   "60 percent"
+  ],
+  "answer": "A",
+  "explanation": "Liquid refrigerant expands when warmed, so a cylinder must never be filled liquid full. The common working limit is 80 percent of capacity, consistent with DOT outage rules.",
+  "ref": "Common cylinder safe-handling practice (cylinder manufacturer guidance)"
+ },
+ {
+  "area": "Type I",
+  "question": "Which of these is listed as an example of a small appliance?",
+  "choices": [
+   "A household refrigerator",
+   "A 400-ton chiller",
+   "A rooftop unit charged on site",
+   "A split system with field-run lines"
+  ],
+  "answer": "A",
+  "explanation": "The definition's examples include refrigerators, freezers, room air conditioners, dehumidifiers, vending machines and drinking water coolers.",
+  "ref": "40 CFR 82.152 (definition of small appliance)"
+ },
+ {
+  "area": "Type I",
+  "question": "Do you need certification to dispose of a small appliance, such as a window air conditioner, without servicing it?",
+  "choices": [
+   "Yes, Type III",
+   "Yes, but only in some states",
+   "No, and refrigerant may be vented first",
+   "No, but the refrigerant must be recovered correctly before disposal and the final processor must verify it"
+  ],
+  "answer": "D",
+  "explanation": "Disposing of small appliances does not itself require certification, but the refrigerant must still be recovered to the required levels or verified as recovered by the final processor.",
+  "ref": "40 CFR 82.161; 40 CFR 82.155"
+ },
+ {
+  "area": "Type I",
+  "question": "Small appliances are required to have which service feature to make refrigerant removal possible?",
+  "choices": [
+   "A flare adapter",
+   "A Schrader core removal tool",
+   "A process stub",
+   "A sight glass"
+  ],
+  "answer": "C",
+  "explanation": "Small appliances must be built with a process stub, and other appliances with a servicing aperture, to help refrigerant removal.",
+  "ref": "40 CFR 82.154(e)"
+ },
+ {
+  "area": "Type I",
+  "question": "Which task counts as 'opening' a small appliance?",
+  "choices": [
+   "Attaching gauges to the process stub",
+   "Cutting its sealed system open",
+   "Reading pressures",
+   "Connecting a recovery hose"
+  ],
+  "answer": "B",
+  "explanation": "Opening is any work that would release refrigerant to the atmosphere. Connecting gauges or hoses does not count.",
+  "ref": "40 CFR 82.152 (definition of opening)"
+ },
+ {
+  "area": "Type I",
+  "question": "What does it mean if a final processor knowingly accepts a false signed statement about refrigerant recovery?",
+  "choices": [
+   "That acceptance is a violation",
+   "Nothing, the paperwork protects the processor",
+   "The processor is protected if the paperwork looks complete",
+   "The statement is automatically corrected"
+  ],
+  "answer": "A",
+  "explanation": "Accepting a statement or contract that the recipient knew or had reason to know was false is a violation.",
+  "ref": "40 CFR 82.155"
+ },
+ {
+  "area": "Type II",
+  "question": "A refrigerant has a liquid saturation pressure of 45 to 170 psia at 104 degrees F. Its appliance is classified as:",
+  "choices": [
+   "High-pressure",
+   "Low-pressure",
+   "Medium-pressure",
+   "Very high-pressure"
+  ],
+  "answer": "C",
+  "explanation": "Medium-pressure covers 45 to 170 psia at 104 degrees F. R-134a and R-12 are listed examples.",
+  "ref": "40 CFR 82.152 (definition of medium-pressure appliance)"
+ },
+ {
+  "area": "Type II",
+  "question": "Using new recovery equipment, what vacuum is required for a medium-pressure appliance with a full charge of 120 pounds?",
+  "choices": [
+   "10 inches of mercury vacuum",
+   "0 inches of mercury",
+   "15 inches of mercury vacuum",
+   "4 inches of mercury vacuum"
+  ],
+  "answer": "A",
+  "explanation": "Medium-pressure appliances with a full charge under 200 pounds need 10 inches Hg vacuum.",
+  "ref": "40 CFR 82.156(a), Table 1"
+ },
+ {
+  "area": "Type II",
+  "question": "Which of these is considered 'major' maintenance, service or repair under the definitions?",
+  "choices": [
+   "Removing a compressor",
+   "Replacing a filter-drier cap",
+   "Checking pressures with gauges",
+   "Cleaning a condenser coil without opening the circuit"
+  ],
+  "answer": "A",
+  "explanation": "Major work includes removing a compressor, condenser, evaporator or auxiliary heat exchange coil, or leaving an opening over 4 square inches of flow area open for over 15 minutes.",
+  "ref": "40 CFR 82.152 (definition of major maintenance, service or repair)"
+ },
+ {
+  "area": "Type II",
+  "question": "A high-pressure appliance needs a repair that is not major, and it will not be evacuated to the atmosphere afterward. Before it is opened, it must be evacuated to:",
+  "choices": [
+   "A pressure no higher than 0 psig",
+   "At least 15 inches of mercury vacuum",
+   "25 mm Hg absolute",
+   "At least 10 psig"
+  ],
+  "answer": "A",
+  "explanation": "For non-major repairs not followed by evacuation to the atmosphere, medium-, high- and very high-pressure appliances must be evacuated to no higher than 0 psig before opening.",
+  "ref": "40 CFR 82.156(a)(1)"
+ },
+ {
+  "area": "Type II",
+  "question": "Which action is a violation of the venting prohibition?",
+  "choices": [
+   "Releasing nitrogen after a pressure test",
+   "Releasing water from a condensate pan",
+   "Minimal loss when disconnecting gauges while following required practices",
+   "Knowingly releasing recovered R-22 from a cylinder into the air"
+  ],
+  "answer": "D",
+  "explanation": "Knowingly releasing recovered class I or II refrigerant (such as R-22) violates the rule. Nitrogen is exempt, and minimal releases in good-faith recovery are not violations.",
+  "ref": "40 CFR 82.154(a)(1)-(3)"
+ },
+ {
+  "area": "Type III",
+  "question": "Which refrigerant is listed as a low-pressure example?",
+  "choices": [
+   "R-22",
+   "R-123",
+   "R-410A",
+   "R-134a"
+  ],
+  "answer": "B",
+  "explanation": "R-11, R-123, R-113 and R-245fa are listed examples of low-pressure refrigerants.",
+  "ref": "40 CFR 82.152"
+ },
+ {
+  "area": "Type III",
+  "question": "When pressurizing a low-pressure appliance whose refrigerant boils at or below 85 degrees F at standard atmospheric pressure, which method must not be used?",
+  "choices": [
+   "Methods such as nitrogen that require later purging",
+   "Controlled hot water",
+   "Heating blankets",
+   "The system's own refrigerant vapor"
+  ],
+  "answer": "A",
+  "explanation": "For low-pressure refrigerants boiling at or below 85 degrees F at 29.9 inches Hg, the rule bars pressurizing methods such as nitrogen that require subsequent purging.",
+  "ref": "40 CFR 82.156(a)(1)(ii)"
+ },
+ {
+  "area": "Type III",
+  "question": "Why must care be taken to keep water from freezing in the tubes while evacuating a low-pressure chiller?",
+  "choices": [
+   "Freezing water can split the tubes and cause leaks",
+   "Ice raises the pressure",
+   "It improves recovery rate",
+   "It damages the cylinder"
+  ],
+  "answer": "A",
+  "explanation": "Evacuating a chiller with water in the tubes can cool them below freezing, rupturing tubes and mixing water with refrigerant. Keep water flowing or drained.",
+  "ref": "EPA Section 608 technician training topics, low-pressure equipment"
+ },
+ {
+  "area": "Type III",
+  "question": "Does disposing of a low-pressure appliance require certification?",
+  "choices": [
+   "No",
+   "Only for appliances over 1,000 pounds",
+   "Only Type I",
+   "Yes, Type III or Universal"
+  ],
+  "answer": "D",
+  "explanation": "Type III certification covers disposing of low-pressure appliances. Disposal-only exceptions cover only small appliances, MVACs and MVAC-like appliances.",
+  "ref": "40 CFR 82.161"
+ },
+ {
+  "area": "Type III",
+  "question": "A Type III exam must contain at least how many Type III questions?",
+  "choices": [
+   "10",
+   "25",
+   "50",
+   "100"
+  ],
+  "answer": "B",
+  "explanation": "Each exam must have at least 25 core questions plus at least 25 questions from each relevant technician group.",
+  "ref": "40 CFR 82.161"
+ }
+]
