@@ -11,6 +11,20 @@
 
 Independent study aid. Not affiliated with or endorsed by the U.S. EPA or any certifying organization. These are original questions, not actual test items. Rules change: check the current regulations on [eCFR](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F) before your test.
 
+<!-- study-guides:start -->
+## Study guides on the site
+
+Free topic guides with worked examples, all at [sentry-epa608.judestrahm.workers.dev](https://sentry-epa608.judestrahm.workers.dev/):
+
+- [EPA 608 core practice questions (free, with answers)](https://sentry-epa608.judestrahm.workers.dev/core/)
+- [EPA 608 Type I practice questions (free, with answers)](https://sentry-epa608.judestrahm.workers.dev/type-1/)
+- [EPA 608 Type II practice questions (free, with answers)](https://sentry-epa608.judestrahm.workers.dev/type-2/)
+- [EPA 608 Type III practice questions (free, with answers)](https://sentry-epa608.judestrahm.workers.dev/type-3/)
+- [EPA 608 cheat sheet: evacuation levels and numbers to memorize](https://sentry-epa608.judestrahm.workers.dev/cheat-sheet/)
+- [EPA 608 test FAQ: questions, passing score, Universal and your card](https://sentry-epa608.judestrahm.workers.dev/test-faq/)
+- [EPA 608 leak rate rules: thresholds, calculation and repair timelines (2026)](https://sentry-epa608.judestrahm.workers.dev/leak-repair/)
+<!-- study-guides:end -->
+
 ## Questions
 
 **1. What is the Montreal Protocol?** _(Core)_
