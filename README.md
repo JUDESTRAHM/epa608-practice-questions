@@ -11,6 +11,27 @@
 
 Independent study aid. Not affiliated with or endorsed by the U.S. EPA or any certifying organization. These are original questions, not actual test items. Rules change: check the current regulations on [eCFR](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F) before your test.
 
+<!-- look:start -->
+## Look inside the full practice bank
+
+The full bank is one 27-page PDF: 100 original questions (25 each for Core, Type I, Type II and Type III), each area followed by an answer key that explains every answer and cites its source (92 of the 100 cite a 40 CFR Part 82 section), plus a one-page sheet of the numbers to memorize. Three real pages:
+
+| Page 16: Type II questions | Page 19: answer key with citations | Page 27: numbers to memorize |
+|---|---|---|
+| ![Page 16 of the PDF](look/type2-questions.jpg) | ![Page 19 of the PDF](look/type2-answers.jpg) | ![Page 27 of the PDF](look/numbers.jpg) |
+
+| Section | Questions | Pages |
+|---|---|---|
+| How to use it | | 2 |
+| Core | 25 | 3 to 8 |
+| Type I (small appliances) | 25 | 9 to 14 |
+| Type II (high-pressure) | 25 | 15 to 20 |
+| Type III (low-pressure) | 25 | 21 to 26 |
+| Numbers to memorize | | 27 |
+
+Price: $15 one-time. Checkout opens soon on [sentry-epa608.judestrahm.workers.dev](https://sentry-epa608.judestrahm.workers.dev/#get); the 20 free questions and the study guides are live now.
+<!-- look:end -->
+
 <!-- study-guides:start -->
 ## Study guides on the site
 
