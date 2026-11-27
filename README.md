@@ -30,6 +30,8 @@ The full bank is one 27-page PDF: 100 original questions (25 each for Core, Type
 | Numbers to memorize | | 27 |
 
 Price: $15 one-time. Checkout opens soon on [sentry-epa608.judestrahm.workers.dev](https://sentry-epa608.judestrahm.workers.dev/#get); the 20 free questions and the study guides are live now.
+
+**Want an email when checkout opens?** Click **Watch** at the top of this repo, choose **Custom**, tick **Releases**, then **Apply**. A release named "Checkout open" is published here the day the full bank goes on sale, and GitHub emails everyone watching releases. Nothing else is sent.
 <!-- look:end -->
 
 <!-- study-guides:start -->
